@@ -25,7 +25,17 @@ class Atleta {
         // Fórmula: imc = peso / (altura x altura)
         return ((this.peso / (this.altura * 2)).toFixed(2))
     }
-    calculaMediaValida(){}
+    calculaMediaValida(){
+        let notasOrdenadas = [this.notas].sort(function(a, b){return a - b});
+        let notasValidas = notasOrdenadas.slice (1, notasOrdenadas.length -1);
+        let soma = 0
+        notasValidas.forEach(function(){
+            soma = soma + nota
+        });
+        let media = (soma / notasValidas.length).toFixed(2)
+
+    }
+
     obtemNomeAtleta(){}
     obtemIdadeAtleta(){}
     obtemPesoAtleta(){}
